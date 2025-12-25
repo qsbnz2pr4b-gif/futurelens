@@ -1,0 +1,8 @@
+{
+  "name": "AI 智教眼镜助手",
+  "description": "AI 智教眼镜的新一代管理与交互伴侣。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
